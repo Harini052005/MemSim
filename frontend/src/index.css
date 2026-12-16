@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-memsim-peach: #F4BAA3;
+  --color-memsim-cream: #F4F0E2;
+  --color-memsim-sky: #A6C8E2;
+  --color-memsim-steel: #619DC6;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide {
+  animation: fadeSlideUp 260ms ease-out both;
+}

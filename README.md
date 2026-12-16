@@ -2,7 +2,28 @@
 
 **Working title:** MemSim: A Reproducible Computational Framework for Testing Competing Accounts of Working Memory–Long-Term Memory Interaction
 
-> **Current status:** **Backend Modules 1–8 complete & verified (`53/53` `pytest` passing)**. Ready for **Module 9 (`frontend/` — React + Vite + Tailwind CSS)** with `backend/` frozen per [rules.md](rules.md).
+> **Current status:** **All 9 modules complete & verified** (`backend/`: `53/53` `pytest` passing; `frontend/`: React + Vite + Tailwind CSS production build verified with zero inline CSS).
+
+---
+
+## Quick Start (Local Run)
+
+1. **Start the Backend (from `MemSim/backend`):**
+   ```powershell
+   uvicorn memsim.api.app:app --reload --port 8000
+   ```
+2. **Start the Frontend (from `MemSim/frontend`):**
+   ```powershell
+   npm run dev
+   ```
+3. **Run Backend Tests (from `MemSim/backend`):**
+   ```powershell
+   python -m pytest tests -c pyproject.toml -v
+   ```
+4. **Run Reproducible CLI Example (from `MemSim/backend`):**
+   ```powershell
+   python examples/basic_model_recovery.py
+   ```
 
 ---
 
