@@ -2,7 +2,7 @@
 
 **Working title:** MemSim: A Reproducible Computational Framework for Testing Competing Accounts of Working Memory–Long-Term Memory Interaction
 
-> **Current status:** **Milestone 0 complete** (repository skeleton and research-audit templates created). No theoretical model equations, empirical analyses, or frontend components have been implemented yet.
+> **Current status:** **Backend Modules 1–8 complete & verified (`53/53` `pytest` passing)**. Ready for **Module 9 (`frontend/` — React + Vite + Tailwind CSS)** with `backend/` frozen per [rules.md](rules.md).
 
 ---
 

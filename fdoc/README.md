@@ -1,6 +1,6 @@
 # Frontend Documentation (`fdoc/`)
 
-> **Current Phase:** Milestone 0 — Frontend is **reserved (`frontend/.gitkeep`) and must not be implemented** until `backend/` is completely finished and approved (`rules.md` Section 2).
+> **Current Phase:** **Backend Modules 1–8 Complete (`53/53` `pytest` passing)** — Ready to begin **Module 9 (`frontend/`, React + Vite + Tailwind CSS)** upon user confirmation (freezing `backend/`).
 
 ---
 
@@ -39,3 +39,4 @@
 - **2026-12-16 (Module 5 — `evaluation/`):** Documented `PredictiveCheckResult`, `DistinguishabilityResult`, and `limitations` display rules in `fdoc/evaluation_README.md` for Model Comparison and Experimental Design Explorer pages.
 - **2026-12-16 (Module 6 — `data/`):** Documented `DatasetProvenance`, PII-blocking guarantees, and synthetic vs. empirical badge rules in `fdoc/data_README.md` for the Data & Reproducibility page.
 - **2026-12-16 (Module 7 — `reporting/`):** Documented `run_manifest.json` provenance fields and CSV/PNG artifact contracts in `fdoc/reporting_README.md` for the Data & Reproducibility page.
+- **2026-12-16 (Module 8 — `api/`):** Documented all 10 `/api/v1` FastAPI endpoints, CORS settings, `null` handling, and page-to-endpoint mappings in `fdoc/api_README.md`.
