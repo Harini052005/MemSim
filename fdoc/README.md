@@ -32,3 +32,4 @@
 
 ## 3. Backend-Frontend Synchronization Log
 - **2026-12-16 (Milestone 0):** Reserved `frontend/` directory and documented Tailwind CSS + Color Hunt palette rules. No frontend packages or components created yet; awaiting backend completion and framework confirmation.
+- **2026-12-16 (Module 1 — `models/`):** Documented model IDs (`boosting`, `chunking`, `offloading`), 3-parameter bounds, and trial-input contract in `fdoc/models_README.md` for future Module 9 UI integration.

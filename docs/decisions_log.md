@@ -23,4 +23,4 @@ This log records architectural, scientific, and scope decisions, alternatives co
 
 | ID | Milestone | Question | Impact | Status |
 |---|---|---|---|---|
-| Q-004 | M1 | Formal mathematical model specification (`docs/model_specification.md`) review & approval before writing any model equations in `backend/src/memsim/models/`. | Required by `MemSim_Project_Specification.md` Section 16.4 Milestone 1. | Pending Milestone 1 draft |
+| Q-004 | M1 | Formal mathematical model specification (`docs/model_specification.md`) review & approval before writing any model equations in `backend/src/memsim/models/`. | Required by `MemSim_Project_Specification.md` Section 16.4 Milestone 1. | Approved (`"yes begin module 1"`) |

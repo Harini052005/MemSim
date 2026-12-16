@@ -17,7 +17,7 @@ These rules govern all development, architecture, styling, data handling, and AI
 - **Dedicated documentation folders (`bdoc/` and `fdoc/`):**
   - `bdoc/` stores all documentation and technical information about the **backend** (architecture, modules, models, schemas, endpoints, tests, and changes).
   - `fdoc/` stores all documentation and technical information about the **frontend** (pages, reusable components, Tailwind design tokens, API integration contracts, and changes).
-  - **Update on every finished module:** Every time any module is finished, update **both** `bdoc/` and `fdoc/` to keep backend and frontend documentation accurate and synchronized (e.g., documenting module details in its respective folder and updating integration/interface notes in the counterpart folder).
+  - **Update on every finished module:** Every time any module is finished, create a dedicated README file with an appropriate module name (e.g., `<module>_README.md`) inside **both** `bdoc/` and `fdoc/`, and update the folder index (`bdoc/README.md` and `fdoc/README.md`) so backend and frontend documentation stay accurate and synchronized (documenting module details in its respective folder and integration/UI-contract impact in the counterpart folder).
 - **Strict build order:**
   1. Build, test, and complete the **backend** first.
   2. Move to the **frontend** only after the backend is finished and approved.

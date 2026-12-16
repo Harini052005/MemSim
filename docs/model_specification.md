@@ -1,7 +1,6 @@
 # Mathematical Model Specification (`model_specification.md`)
 
-> **Status:** Milestone 1 draft (2026-12-16) — **Awaiting Researcher Review & Approval.**
-> Per `MemSim_Project_Specification.md` (Section 5.3 & Section 16.4 Milestone 1), **no equations may be implemented in `backend/src/memsim/models/` until the user reviews and approves this specification.**
+> **Status:** Milestone 1 approved (2026-12-16) — Ready for Module 1 implementation in `backend/src/memsim/models/`.
 >
 > Theoretical mechanisms are grounded in the primary papers audited in `docs/literature_review.md`. Specific functional forms linking those mechanisms to trial-level $m$-AFC probabilities are explicitly marked below as **Project Operationalisations** for review.
 

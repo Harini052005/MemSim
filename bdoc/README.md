@@ -22,16 +22,17 @@ Per `rules.md`, the backend (`backend/`) must be **designed, implemented, tested
 
 | Module | Responsibility | Current Status |
 |---|---|---|
-| `models/` | Shared base model interface + boosting, chunking, offloading models | Milestone 0 stub (no equations yet) |
-| `simulation/` | Reproducible trial-level simulator and experimental condition sweeps | Milestone 0 stub |
-| `fitting/` | Likelihood computation, parameter estimation, model comparison | Milestone 0 stub |
-| `recovery/` | Parameter-recovery and model-recovery pipelines | Milestone 0 stub |
-| `evaluation/` | Predictive checks and evaluation metrics | Milestone 0 stub |
-| `data/` | Dataset schemas and loaders (gated by `docs/dataset_audit.md`) | Milestone 0 stub |
-| `reporting/` | Reproducible figure and table generation | Milestone 0 stub |
-| `api/` | Backend HTTP layer exposing tested `memsim` workflows to `frontend/` | Milestone 0 stub |
+| 1. `models/` | Shared base model interface + boosting, chunking, offloading models | **Completed** (`bdoc/models_README.md`, 12/12 unit tests passing) |
+| 2. `simulation/` | Reproducible trial-level simulator and experimental condition sweeps | Next up (Milestone 3) |
+| 3. `fitting/` | Likelihood computation, parameter estimation, model comparison | Planned |
+| 4. `recovery/` | Parameter-recovery and model-recovery pipelines | Planned |
+| 5. `evaluation/` | Predictive checks and evaluation metrics | Planned |
+| 6. `data/` | Dataset schemas and loaders (gated by `docs/dataset_audit.md`) | Planned (Gated) |
+| 7. `reporting/` | Reproducible figure and table generation | Planned |
+| 8. `api/` | FastAPI HTTP layer exposing tested `memsim` workflows to `frontend/` | Planned (Final backend module) |
 
 ---
 
 ## 4. Module Update Log
 - **2026-12-16 (Milestone 0):** Created `backend/` directory skeleton, `pyproject.toml`, `requirements.txt`, `configs/default.yaml`, package `__init__.py` stubs, and `data/README.md`. No scientific logic or endpoints implemented yet.
+- **2026-12-16 (Module 1 — `models/`):** Implemented `BaseWMModel`, input/parameter validation, `BoostingModel`, `ChunkingModel`, `OffloadingModel`, and `MODEL_REGISTRY` with 12 passing tests in `backend/tests/test_models.py`. Added `bdoc/models_README.md`.
