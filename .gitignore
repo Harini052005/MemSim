@@ -1,4 +1,4 @@
-# Python
+# Python & packaging
 __pycache__/
 *.py[cod]
 *$py.class
@@ -6,28 +6,59 @@ __pycache__/
 .eggs/
 build/
 dist/
+pip-wheel-metadata/
 .venv/
 venv/
 env/
+ENV/
 
-# Testing & coverage
+# Testing, linting & type checking
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
+.coverage.*
 htmlcov/
+junit.xml
 
-# Frontend (reserved for post-backend phase)
+# Environment variables & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Frontend (React + Vite + Tailwind — reserved for Module 9)
 frontend/node_modules/
 frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
 frontend/.next/
+frontend/*.local
 
-# Data & generated outputs (never commit raw/restricted datasets or large artifacts)
+# Research data & generated outputs (never commit raw/restricted datasets or large binaries)
 backend/data/raw/
 backend/data/processed/
 backend/outputs/*
 !backend/outputs/.gitkeep
+*.edf
+*.bdf
+*.fif
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+*.npy
+*.npz
+*.parquet
+*.h5
+*.hdf5
 
 # IDE & OS
 .vscode/
 .idea/
+*.swp
+*.swo
 .DS_Store
 Thumbs.db
+desktop.ini

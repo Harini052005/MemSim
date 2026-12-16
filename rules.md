@@ -54,3 +54,4 @@ These rules govern all development, architecture, styling, data handling, and AI
 ## 6. Version Control (Manual Git Only)
 - **Never run Git operations:** Never execute any `git` commands (such as `git add`, `git commit`, `git push`, `git pull`, `git checkout`, `git branch`, `git reset`, `git init`, etc.).
 - **Always manual:** All Git and version-control operations must be performed manually by the user.
+- **Maintain `.gitignore`:** Always keep `.gitignore` up to date with all necessary ignore patterns (virtual environments, caches, `node_modules`, build artifacts, `.env` secrets, logs, raw/processed datasets, large binaries, and generated outputs) as new modules or tools are added.
