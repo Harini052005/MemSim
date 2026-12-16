@@ -25,9 +25,9 @@ Per `rules.md`, the backend (`backend/`) must be **designed, implemented, tested
 | 1. `models/` | Shared base model interface + boosting, chunking, offloading models | **Completed** (`bdoc/models_README.md`, 12/12 unit tests passing) |
 | 2. `simulation/` | Reproducible trial-level simulator and experimental condition sweeps | **Completed** (`bdoc/simulation_README.md`, 11/11 unit tests passing; 23/23 total) |
 | 3. `fitting/` | Likelihood computation, parameter estimation, model comparison | **Completed** (`bdoc/fitting_README.md`, 8/8 unit tests passing; 31/31 total) |
-| 4. `recovery/` | Parameter-recovery and model-recovery pipelines | Next up (Milestone 4) |
-| 5. `evaluation/` | Predictive checks and evaluation metrics | Planned |
-| 6. `data/` | Dataset schemas and loaders (gated by `docs/dataset_audit.md`) | Planned (Gated) |
+| 4. `recovery/` | Parameter-recovery and model-recovery pipelines | **Completed** (`bdoc/recovery_README.md`, 6/6 unit tests passing; 37/37 total) |
+| 5. `evaluation/` | Predictive checks and evaluation metrics | **Completed** (`bdoc/evaluation_README.md`, 6/6 unit tests passing; 43/43 total) |
+| 6. `data/` | Dataset schemas and loaders (gated by `docs/dataset_audit.md`) | Next up (Gated schema & validation layer) |
 | 7. `reporting/` | Reproducible figure and table generation | Planned |
 | 8. `api/` | FastAPI HTTP layer exposing tested `memsim` workflows to `frontend/` | Planned (Final backend module) |
 
@@ -38,3 +38,5 @@ Per `rules.md`, the backend (`backend/`) must be **designed, implemented, tested
 - **2026-12-16 (Module 1 — `models/`):** Implemented `BaseWMModel`, input/parameter validation, `BoostingModel`, `ChunkingModel`, `OffloadingModel`, and `MODEL_REGISTRY` with 12 passing tests in `backend/tests/test_models.py`. Added `bdoc/models_README.md`.
 - **2026-12-16 (Module 2 — `simulation/`):** Implemented `TrialDesignConfig`, `build_trial_table()`, `simulate_dataset()`, `simulate_multi_subject()`, `sweep_model_predictions()`, and `summarize_prediction_spread()` with 11 passing tests in `backend/tests/test_simulation.py` (23/23 total). Added `bdoc/simulation_README.md`.
 - **2026-12-16 (Module 3 — `fitting/`):** Implemented `negative_log_likelihood()`, `compute_information_criteria()`, `estimate_parameter_se()`, `fit_model()`, `cross_validate_model()`, and `compare_models()` with 8 passing tests in `backend/tests/test_fitting.py` (31/31 total). Added `bdoc/fitting_README.md`.
+- **2026-12-16 (Module 4 — `recovery/`):** Implemented `sample_parameter_sets()`, `run_parameter_recovery()`, and `run_model_recovery()` (confusion & inversion matrices with explicit `"inconclusive"` column) with 6 passing tests in `backend/tests/test_recovery.py` (37/37 total). Added `bdoc/recovery_README.md`.
+- **2026-12-16 (Module 5 — `evaluation/`):** Implemented `run_predictive_check()`, `compare_predictive_checks()`, `bernoulli_jsd()`, and `evaluate_distinguishability()` with 6 passing tests in `backend/tests/test_evaluation.py` (43/43 total). Added `bdoc/evaluation_README.md`.

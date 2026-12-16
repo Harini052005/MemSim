@@ -35,3 +35,5 @@
 - **2026-12-16 (Module 1 — `models/`):** Documented model IDs (`boosting`, `chunking`, `offloading`), 3-parameter bounds, and trial-input contract in `fdoc/models_README.md` for future Module 9 UI integration.
 - **2026-12-16 (Module 2 — `simulation/`):** Documented `TrialDesignConfig`, `SimulationResult`, and condition-sweep contracts in `fdoc/simulation_README.md` for future Model Simulator and Experimental Design Explorer pages.
 - **2026-12-16 (Module 3 — `fitting/`):** Documented `FitResult`, `ModelComparisonResult`, `is_inconclusive`, and diagnostic warning contracts in `fdoc/fitting_README.md` for the future Model Comparison page.
+- **2026-12-16 (Module 4 — `recovery/`):** Documented `ParameterRecoveryResult`, `ModelRecoveryResult`, and `"inconclusive"` confusion-matrix contracts in `fdoc/recovery_README.md` for the future Recovery Analysis page.
+- **2026-12-16 (Module 5 — `evaluation/`):** Documented `PredictiveCheckResult`, `DistinguishabilityResult`, and `limitations` display rules in `fdoc/evaluation_README.md` for Model Comparison and Experimental Design Explorer pages.
