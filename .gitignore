@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend (reserved for post-backend phase)
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+
+# Data & generated outputs (never commit raw/restricted datasets or large artifacts)
+backend/data/raw/
+backend/data/processed/
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Default MemSim configuration (Milestone 0 placeholder)
+# Model-specific parameters will be added only after docs/model_specification.md is approved.
+
+project:
+  name: "MemSim"
+  version: "0.1.0"
+  random_seed: 42
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  outputs_dir: "outputs"
+
+logging:
+  level: "INFO"

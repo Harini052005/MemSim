@@ -1,0 +1,34 @@
+# Frontend Documentation (`fdoc/`)
+
+> **Current Phase:** Milestone 0 — Frontend is **reserved (`frontend/.gitkeep`) and must not be implemented** until `backend/` is completely finished and approved (`rules.md` Section 2).
+
+---
+
+## 1. Purpose & Rules
+- **Build sequence:** Start `frontend/` only after `backend/` is complete. Never modify `backend/` while working on `frontend/` without explicit user permission.
+- **Styling mandate:**
+  - Unified design system across all pages and components.
+  - **Tailwind CSS only** — never use inline CSS (`style="..."`, inline `<style>` overrides, or JS style objects) anywhere.
+- **Required Color Palette** ([Color Hunt Palette](https://colorhunt.co/palette/f4baa3f4f0e2a6c8e2619dc6)):
+  - `#F4BAA3` — Accent / Warm Peach
+  - `#F4F0E2` — Background / Warm Cream
+  - `#A6C8E2` — Secondary / Soft Sky Blue
+  - `#619DC6` — Primary / Steel Blue
+
+---
+
+## 2. Planned Stack & Pages (Pending Backend Completion & User Confirmation)
+- **Frontend framework:** **React + Vite + Tailwind CSS** (confirmed by user; remains dormant until `backend/` is completed and frozen).
+- **Primary modelled WM paradigm (v1):** **Visual change detection / colour–object binding** (API contracts will reflect this paradigm once `backend/` is built).
+- **Planned functional views (adapted from `MemSim_Project_Specification.md` Section 10):**
+  1. Overview (project purpose, three accounts, clear synthetic vs. empirical separation, limitations)
+  2. Model Simulator (select model, parameters, conditions, deterministic seed, outcome plots)
+  3. Model Comparison (fit/predictive metrics, uncertainty, diagnostics, inconclusive labels)
+  4. Recovery Analysis (parameter-recovery plots, model-recovery confusion matrices)
+  5. Experimental Design Explorer (overlap vs. separation across conditions)
+  6. Data & Reproducibility (provenance, licence, config, seed, software version, exportable outputs)
+
+---
+
+## 3. Backend-Frontend Synchronization Log
+- **2026-12-16 (Milestone 0):** Reserved `frontend/` directory and documented Tailwind CSS + Color Hunt palette rules. No frontend packages or components created yet; awaiting backend completion and framework confirmation.
