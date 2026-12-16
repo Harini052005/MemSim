@@ -37,3 +37,4 @@
 - **2026-12-16 (Module 3 — `fitting/`):** Documented `FitResult`, `ModelComparisonResult`, `is_inconclusive`, and diagnostic warning contracts in `fdoc/fitting_README.md` for the future Model Comparison page.
 - **2026-12-16 (Module 4 — `recovery/`):** Documented `ParameterRecoveryResult`, `ModelRecoveryResult`, and `"inconclusive"` confusion-matrix contracts in `fdoc/recovery_README.md` for the future Recovery Analysis page.
 - **2026-12-16 (Module 5 — `evaluation/`):** Documented `PredictiveCheckResult`, `DistinguishabilityResult`, and `limitations` display rules in `fdoc/evaluation_README.md` for Model Comparison and Experimental Design Explorer pages.
+- **2026-12-16 (Module 6 — `data/`):** Documented `DatasetProvenance`, PII-blocking guarantees, and synthetic vs. empirical badge rules in `fdoc/data_README.md` for the Data & Reproducibility page.
