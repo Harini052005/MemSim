@@ -28,8 +28,8 @@ Per `rules.md`, the backend (`backend/`) must be **designed, implemented, tested
 | 4. `recovery/` | Parameter-recovery and model-recovery pipelines | **Completed** (`bdoc/recovery_README.md`, 6/6 unit tests passing; 37/37 total) |
 | 5. `evaluation/` | Predictive checks and evaluation metrics | **Completed** (`bdoc/evaluation_README.md`, 6/6 unit tests passing; 43/43 total) |
 | 6. `data/` | Dataset schemas and loaders (gated by `docs/dataset_audit.md`) | **Completed** (`bdoc/data_README.md`, 4/4 unit tests passing; 47/47 total) |
-| 7. `reporting/` | Reproducible figure and table generation | Next up (Milestone 8 core) |
-| 8. `api/` | FastAPI HTTP layer exposing tested `memsim` workflows to `frontend/` | Planned (Final backend module) |
+| 7. `reporting/` | Reproducible figure and table generation | **Completed** (`bdoc/reporting_README.md`, 2/2 unit tests passing; 49/49 total) |
+| 8. `api/` | FastAPI HTTP layer exposing tested `memsim` workflows to `frontend/` | Next up (Final backend module) |
 
 ---
 
@@ -41,3 +41,4 @@ Per `rules.md`, the backend (`backend/`) must be **designed, implemented, tested
 - **2026-12-16 (Module 4 — `recovery/`):** Implemented `sample_parameter_sets()`, `run_parameter_recovery()`, and `run_model_recovery()` (confusion & inversion matrices with explicit `"inconclusive"` column) with 6 passing tests in `backend/tests/test_recovery.py` (37/37 total). Added `bdoc/recovery_README.md`.
 - **2026-12-16 (Module 5 — `evaluation/`):** Implemented `run_predictive_check()`, `compare_predictive_checks()`, `bernoulli_jsd()`, and `evaluate_distinguishability()` with 6 passing tests in `backend/tests/test_evaluation.py` (43/43 total). Added `bdoc/evaluation_README.md`.
 - **2026-12-16 (Module 6 — `data/`):** Implemented `DatasetProvenance`, `TrialDataset`, `validate_trial_dataset_frame()`, `save_trial_dataset()`, `load_trial_dataset_csv()`, and `load_simulation_as_dataset()` with 4 passing tests in `backend/tests/test_data_validation.py` (47/47 total). Added `bdoc/data_README.md`.
+- **2026-12-16 (Module 7 — `reporting/`):** Implemented `figures.py`, `tables.py`, `export_recovery_report()`, and `examples/basic_model_recovery.py` with 2 passing tests in `backend/tests/test_reporting.py` (49/49 total). Added `bdoc/reporting_README.md`.
